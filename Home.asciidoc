@@ -1,0 +1,15 @@
+<h1>EPL Accelerometer Amplifier</h1>
+<h2>Abstract</h2>
+That this is not intended to be a long term stable, ultra precise, and etc setup. It's intended to be recalibrated periodically against a real quartz accelerometer. The purpose of this device is to be a short term sensor for things like VsEP shakers.
+<br>
+<h2>Design</h2>
+This is basically just the <a href="https://github.com/evanfoss/epl_micamp">EPL Microphone Amplifier</a> with a few tweeks. The low frequency response is altered by C1 being altered to a much larger value (10uF). The bias voltage is now 9V so the resistors that set it R22 and R23 were changed for this reason.<br>
+<br>
+The really complicated part of this redesign was actually just altering the board mechanically to fit the larger C1 value, and to accommodate the new input connector which is not PCB mounted.<br>
+<br>
+<h2>Assembly</h2>
+This device has quirks in assembly. You have wrap C1 in copper tape and ground it. The cable for the input signal from CONN7 must be coax.<br>
+<br>
+<h2>Long term vision</h2>
+* TinyQG connectors seem to be falling out of fashion so I might need to change the connector.<br>
+* The quartz polymer sensor we prefer to use with this BU-21771-000‎ from Knowles might not be around much longer.<br>
